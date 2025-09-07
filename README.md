@@ -1,2 +1,2 @@
-# jameson_goes_to_work
+# Jameson Goes to Work
 A game where Jameson rides his scooter to work
